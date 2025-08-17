@@ -1,0 +1,52 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;700&family=Inter:wght@300;400;500&display=swap');
+:root {
+  --font-playfair: 'Playfair Display', serif;
+  --font-inter: 'Inter', sans-serif;
+}
+
+body {
+  font-family: var(--font-inter);
+  background: #0a0a0a;
+  color: #fff;
+  line-height: 1.6;
+}
+
+/* Custom Animations */
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(30px);}
+  to { opacity: 1; transform: translateY(0);}
+}
+.animate-fadeInUp {
+  animation: fadeInUp 0.7s cubic-bezier(.23,1.16,.57,1.01) both;
+}
+@keyframes fadeInUp2 {
+  from { opacity: 0; transform: translateY(30px);}
+  to { opacity: 1; transform: translateY(0);}
+}
+.animate-fadeInUp2 {
+  animation: fadeInUp 1s cubic-bezier(.23,1.16,.57,1.01) 0.3s both;
+}
+
+/* For Playfair font */
+.font-playfair {
+  font-family: var(--font-playfair);
+}
+
+/* For Inter font */
+.font-inter {
+  font-family: var(--font-inter);
+}
+
+/* Navbar scrolled class */
+.navbar.scrolled {
+  background: rgba(0,0,0,0.95) !important;
+  padding-top: 15px !important;
+  padding-bottom: 15px !important;
+}
+
+/* Hide scrollbars for aesthetics */
+body::-webkit-scrollbar {
+  width: 0 !important;
+  background: transparent !important;
+}
